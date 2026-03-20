@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+venv/
+logs/trading_bot.log
+logs/trading_bot.log.*
